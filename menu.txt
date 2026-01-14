@@ -1,0 +1,9 @@
+﻿E,Eggs,1.00
+B,Bacon,1.25
+P,Potatoes,2.25
+T,Toast,0.50
+C,Coffee,0.75
+O,Orange Juice,1.25
+A,Apple Juice,1.00
+M,Milk,1.00
+
